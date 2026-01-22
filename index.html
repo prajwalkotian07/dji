@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Button Example</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .login-btn {
+      background-color: #4CAF50; /* Green */
+      border: none;
+      color: white;
+      padding: 12px 24px;
+      text-align: center;
+      text-decoration: none;
+      display: inline-block;
+      font-size: 16px;
+      border-radius: 6px;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+      cursor: pointer;
+    }
+
+    .login-btn:hover {
+      background-color: #45a049;
+      transform: scale(1.05);
+    }
+
+    .login-btn:active {
+      background-color: #3e8e41;
+      transform: scale(0.98);
+    }
+
+    /* Optional: secondary style */
+    .login-btn.secondary {
+      background-color: #008CBA; /* Blue */
+    }
+
+    .login-btn.secondary:hover {
+      background-color: #007bb5;
+    }
+  </style>
+</head>
+<body>
+  <button class="login-btn">Login</button>
+  <button class="login-btn secondary">Login with Google</button>
+</body>
+</html>
